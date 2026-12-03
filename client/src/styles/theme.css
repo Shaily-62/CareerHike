@@ -1,0 +1,38 @@
+:root {
+    color-scheme: light;
+
+    --background: #F8F5EE;
+    --surface: #FFFFFF;
+    --surface-elevated: #FFFFFF;
+
+    --text-primary: #25213D;
+    --text-secondary: #777180;
+
+    --primary: #7545D6;
+    --primary-hover: #6336BF;
+
+    --highlight: #FFF0B8;
+    --success: #D9F7E9;
+    --border: #E8E2D9;
+
+    --radius-card: 16px;
+    --radius-control: 12px;
+}
+
+.dark {
+    color-scheme: dark;
+
+    --background: #171625;
+    --surface: #242236;
+    --surface-elevated: #2D2A42;
+
+    --text-primary: #F5F2FA;
+    --text-secondary: #B5B1C4;
+
+    --primary: #9672EB;
+    --primary-hover: #A88AF0;
+
+    --highlight: #49402B;
+    --success: #233F35;
+    --border: #39364D;
+}
